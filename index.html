@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-SPORTS</title>
+</head>
+
+<body style="
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+">
+
+  <!-- IMAGEM ESQUERDA -->
+  <div style="
+    width: 50%;
+    height: 100vh;
+    background: url(img/img-direita.jpg) center/cover no-repeat;
+  ">
+  </div>
+
+  <!-- FORMULÁRIO DIREITA -->
+  <div style="
+    width: 50%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0b0b1a;
+    padding: 20px;
+    box-sizing: border-box;
+  ">
+
+    <div style="
+      width: 100%;
+      max-width: 400px;
+      background: rgba(255,255,255,0.05);
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 25px rgba(0,0,0,0.6);
+      color: white;
+    ">
+
+      <h2 style="text-align:center;">SEJA BEM-VINDO AO E-SPORTS</h2>
+      <h3 style="text-align:center; font-weight: normal;">Crie sua conta</h3>
+
+      <form>
+
+        <input type="text" placeholder="NOME COMPLETO" style="
+          width: 100%;
+          padding: 10px;
+          margin: 6px 0;
+          border-radius: 6px;
+          border: none;
+        ">
+
+        <input type="number" placeholder="IDADE" style="
+          width: 100%;
+          padding: 10px;
+          margin: 6px 0;
+          border-radius: 6px;
+          border: none;
+        ">
+
+        <input type="email" placeholder="EMAIL" style="
+          width: 100%;
+          padding: 10px;
+          margin: 6px 0;
+          border-radius: 6px;
+          border: none;
+        ">
+
+        <input type="text" placeholder="SEXO" style="
+          width: 100%;
+          padding: 10px;
+          margin: 6px 0;
+          border-radius: 6px;
+          border: none;
+        ">
+
+        <input type="text" placeholder="TELEFONE" style="
+          width: 100%;
+          padding: 10px;
+          margin: 6px 0;
+          border-radius: 6px;
+          border: none;
+        ">
+
+        <input type="text" placeholder="CELULAR" style="
+          width: 100%;
+          padding: 10px;
+          margin: 6px 0;
+          border-radius: 6px;
+          border: none;
+        ">
+
+        <button type="submit" style="
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: #1db954;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+">
+
+          <img src="img/logo1 (1).jpg" alt="E-Sports" style="
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+  ">
+
+          Criar conta
+        </button>
+
+      </form>
+
+    </div>
+  </div>
+
+  <!-- RESPONSIVIDADE MOBILE -->
+  <style>
+    @media (max-width: 768px) {
+      body {
+        flex-direction: column;
+      }
+
+      div {
+        width: 100% !important;
+        height: 50vh;
+      }
+
+      form {
+        overflow-y: auto;
+        max-height: 60vh;
+      }
+    }
+  </style>
+
+</body>
+
+</html>
